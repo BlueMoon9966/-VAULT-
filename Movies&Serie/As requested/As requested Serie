@@ -658,7 +658,7 @@
        ]
       },
         {
-      "name": "Final Table (2026) สงครามนักปรุง (EP1-2)",
+      "name": "Final Table (2026) สงครามนักปรุง (EP1-12)",
       "author": "🤜Akaraphisit🤛",
       "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Final-Table-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B8%E0%B8%87-300x450.jpg",
       "stations": [
@@ -711,6 +711,60 @@
         "name": "EP 6",
         "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Final-Table-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B8%E0%B8%87-300x450.jpg",
         "url": "https://main.24playerhd.com/newplaylist/8c32cd17a2781456a6d4f5e1/8c32cd17a2781456a6d4f5e1.m3u8",
+        "info": "HD | TH",
+        "isLive": false,
+        "referer": "https://main.24playerhd.com/index_th.php?id=ad698ad1cc2436bbcd79682c&backup=0",
+        "userAgent": "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Edg/153.0.0.0 Mobile Safari/537.36"
+        },
+        {
+        "name": "EP 7",
+        "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Final-Table-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B8%E0%B8%87-300x450.jpg",
+        "url": "https://main.24playerhd.com/newplaylist/2fff170294080aaf7f048307/2fff170294080aaf7f048307.m3u8",
+        "info": "HD | TH",
+        "isLive": false,
+        "referer": "https://main.24playerhd.com/index_th.php?id=ad698ad1cc2436bbcd79682c&backup=0",
+        "userAgent": "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Edg/153.0.0.0 Mobile Safari/537.36"
+        },
+        {
+        "name": "EP 8",
+        "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Final-Table-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B8%E0%B8%87-300x450.jpg",
+        "url": "https://main.24playerhd.com/newplaylist/d5e2839290894b1996202249/d5e2839290894b1996202249.m3u8",
+        "info": "HD | TH",
+        "isLive": false,
+        "referer": "https://main.24playerhd.com/index_th.php?id=ad698ad1cc2436bbcd79682c&backup=0",
+        "userAgent": "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Edg/153.0.0.0 Mobile Safari/537.36"
+        },
+        {
+        "name": "EP 9",
+        "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Final-Table-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B8%E0%B8%87-300x450.jpg",
+        "url": "https://main.24playerhd.com/newplaylist/f0aa8d0746fb3b7001a18434/f0aa8d0746fb3b7001a18434.m3u8",
+        "info": "HD | TH",
+        "isLive": false,
+        "referer": "https://main.24playerhd.com/index_th.php?id=ad698ad1cc2436bbcd79682c&backup=0",
+        "userAgent": "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Edg/153.0.0.0 Mobile Safari/537.36"
+        },
+        {
+        "name": "EP 10",
+        "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Final-Table-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B8%E0%B8%87-300x450.jpg",
+        "url": "https://main.24playerhd.com/newplaylist/6497f46079fb074ba86dd1f6/6497f46079fb074ba86dd1f6.m3u8",
+        "info": "HD | TH",
+        "isLive": false,
+        "referer": "https://main.24playerhd.com/index_th.php?id=ad698ad1cc2436bbcd79682c&backup=0",
+        "userAgent": "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Edg/153.0.0.0 Mobile Safari/537.36"
+        },
+        {
+        "name": "EP 11",
+        "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Final-Table-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B8%E0%B8%87-300x450.jpg",
+        "url": "https://main.24playerhd.com/newplaylist/983db1aabfedc54b9f73619a/983db1aabfedc54b9f73619a.m3u8",
+        "info": "HD | TH",
+        "isLive": false,
+        "referer": "https://main.24playerhd.com/index_th.php?id=ad698ad1cc2436bbcd79682c&backup=0",
+        "userAgent": "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Edg/153.0.0.0 Mobile Safari/537.36"
+        },
+        {
+        "name": "EP 12",
+        "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/Final-Table-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B8%E0%B8%87-300x450.jpg",
+        "url": "https://main.24playerhd.com/newplaylist/b207ec2ea99527b11f025d70/b207ec2ea99527b11f025d70.m3u8",
         "info": "HD | TH",
         "isLive": false,
         "referer": "https://main.24playerhd.com/index_th.php?id=ad698ad1cc2436bbcd79682c&backup=0",
