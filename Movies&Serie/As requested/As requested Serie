@@ -27,6 +27,24 @@
         "isLive": false,
         "referer": "https://main.24playerhd.com/index_th.php?id=1ad640ca2a10ee753059b983&backup=0",
         "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0"
+        },
+        {
+        "name": "EP 3",
+        "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Nine-to-Six-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99-300x450.jpg",
+        "url": "https://main.24playerhd.com/newplaylist/55dece3c95d3cd836146fa1e/55dece3c95d3cd836146fa1e.m3u8",
+        "info": "HD | TH",
+        "isLive": false,
+        "referer": "https://main.24playerhd.com/index_th.php?id=1ad640ca2a10ee753059b983&backup=0",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0"
+        },
+        {
+        "name": "EP 4",
+        "image": "https://www.123-hdc.com/wp-content/uploads/2026/11/Nine-to-Six-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99-300x450.jpg",
+        "url": "https://main.24playerhd.com/newplaylist/0b0bd766aae53ef2a9c09c04/0b0bd766aae53ef2a9c09c04.m3u8",
+        "info": "HD | TH",
+        "isLive": false,
+        "referer": "https://main.24playerhd.com/index_th.php?id=1ad640ca2a10ee753059b983&backup=0",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0"
         }
        ]
       },
